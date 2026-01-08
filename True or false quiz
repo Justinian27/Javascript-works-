@@ -1,0 +1,210 @@
+<html>
+  <head>
+      <title>American History Quiz</title>
+      <link rel="stylesheet" href="Kustomizing.css">
+      <script src="AmericanHistoryQuizI.js"></script>
+  </head>
+<body>
+
+<img src="https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_2,w_3840,h_1920,g_auto/dpr_auto/f_auto/q_auto:eco/v1/washington-crosses-the-delaware?_a=BAVAZGID0"
+id="banner" width="620" height="300">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Surrender_of_Lord_Cornwallis.jpg"
+id="banner" width="620" height="300">
+<img src="https://www.excelsior.edu/wp-content/uploads/2018/08/United-States-History_blog.png"
+id="banner" width="620" height="300">
+
+<label>Hello! Hope you're ready to answer 15 True or False questions about American history!</label>
+
+<div id="results"></div>
+
+ <div>1. America First Committee political group opposed aid to the allies in WW2</div>
+ <button id="btnTrue1">True</button>
+ <button id="btnFalse1">False</button>
+
+ <div>2. Shirley Chisholm was the first African American woman elected to Congress</div>
+ <button id="btnTrue2">True</button>
+ <button id="btnFalse2">False</button>
+
+ <div>3. John Philip Sousa composed "The Stars and Stripes Forever"</div>
+ <button id="btnTrue3">True</button>
+ <button id="btnFalse3">False</button>
+
+ <div>4. July 4, 1777 saw the first organized Independence Day celebration</div>
+ <button id="btnTrue4">True</button>
+ <button id="btnFalse4">False</button>
+
+ <div>5. Benjamin Franklin wanted the turkey to be the national bird</div>
+ <button id="btnTrue5">True</button>
+ <button id="btnFalse5">False</button>
+
+ <div>6. The U.S. Constitution was signed on September 17, 1787</div>
+ <button id="btnTrue6">True</button>
+ <button id="btnFalse6">False</button>
+
+ <div>7. The Treaty of Atlantic ended the Revolutionary War</div>
+ <button id="btnTrue7">True</button>
+ <button id="btnFalse7">False</button>
+
+ <div>8. Santa Fe is the highest capital city in the United States</div>
+ <button id="btnTrue8">True</button>
+ <button id="btnFalse8">False</button>
+
+ <div>9. The Louisiana Purchase doubled the size of the United States</div>
+ <button id="btnTrue9">True</button>
+ <button id="btnFalse9">False</button>
+
+ <div>10. The Bill of Rights was part of the original Constitution</div>
+ <button id="btnTrue10">True</button>
+ <button id="btnFalse10">False</button>
+
+ <div>11. The Emancipation Proclamation freed all enslaved people immediately</div>
+ <button id="btnTrue11">True</button>
+ <button id="btnFalse11">False</button>
+
+ <div>12. The Supreme Court was created by the Constitution</div>
+ <button id="btnTrue12">True</button>
+ <button id="btnFalse12">False</button>
+
+ <div>13. The United States entered World War I in 1917</div>
+ <button id="btnTrue13">True</button>
+ <button id="btnFalse13">False</button>
+
+ <div>14. Abraham Lincoln served two full terms as president</div>
+ <button id="btnTrue14">True</button>
+ <button id="btnFalse14">False</button>
+
+ <div>15. The New Deal was created to help end the Great Depression</div>
+ <button id="btnTrue15">True</button>
+ <button id="btnFalse15">False</button>
+ 
+ <div>Press "Next"" If your ready to go next page!</div>
+  <a href="AmericanHistoryQuizII.html">
+    <button>Next</button>
+  </a>
+ 
+
+</body>
+</html>
+
+window.addEventListener("load", addListener);
+
+function addListener() {
+   document.getElementById("btnTrue1").addEventListener("click", FirstQuestion);
+   document.getElementById("btnFalse1").addEventListener("click", FirstQuestionFalse);
+
+   document.getElementById("btnTrue2").addEventListener("click", SecondQuestion);
+   document.getElementById("btnFalse2").addEventListener("click", SecondQuestionFalse);
+
+   document.getElementById("btnTrue3").addEventListener("click", ThirdQuestion);
+   document.getElementById("btnFalse3").addEventListener("click", ThirdQuestionFalse);
+
+   document.getElementById("btnTrue4").addEventListener("click", FourthQuestion);
+   document.getElementById("btnFalse4").addEventListener("click", FourthQuestionFalse);
+
+   document.getElementById("btnTrue5").addEventListener("click", FifthQuestion);
+   document.getElementById("btnFalse5").addEventListener("click", FifthQuestionFalse);
+
+   document.getElementById("btnTrue6").addEventListener("click", SixthQuestion);
+   document.getElementById("btnFalse6").addEventListener("click", SixthQuestionFalse);
+
+   document.getElementById("btnTrue7").addEventListener("click", SeventhQuestion);
+   document.getElementById("btnFalse7").addEventListener("click", SeventhQuestionFalse);
+
+   document.getElementById("btnTrue8").addEventListener("click", EighthQuestion);
+   document.getElementById("btnFalse8").addEventListener("click", EighthQuestionFalse);
+
+   document.getElementById("btnTrue9").addEventListener("click", NinthQuestion);
+   document.getElementById("btnFalse9").addEventListener("click", NinthQuestionFalse);
+
+   document.getElementById("btnTrue10").addEventListener("click", TenthQuestion);
+   document.getElementById("btnFalse10").addEventListener("click", TenthQuestionFalse);
+
+   document.getElementById("btnTrue11").addEventListener("click", EleventhQuestion);
+   document.getElementById("btnFalse11").addEventListener("click", EleventhQuestionFalse);
+
+   document.getElementById("btnTrue12").addEventListener("click", TwelfthQuestion);
+   document.getElementById("btnFalse12").addEventListener("click", TwelfthQuestionFalse);
+
+   document.getElementById("btnTrue13").addEventListener("click", ThirteenthQuestion);
+   document.getElementById("btnFalse13").addEventListener("click", ThirteenthQuestionFalse);
+
+   document.getElementById("btnTrue14").addEventListener("click", FourteenthQuestion);
+   document.getElementById("btnFalse14").addEventListener("click", FourteenthQuestionFalse);
+
+   document.getElementById("btnTrue15").addEventListener("click", FifteenthQuestion);
+   document.getElementById("btnFalse15").addEventListener("click", FifteenthQuestionFalse);
+}
+
+function FirstQuestion(){ results("Correct!"); }
+function FirstQuestionFalse(){ results("Incorrect!"); }
+
+function SecondQuestion(){ results("Correct!"); }
+function SecondQuestionFalse(){ results("Incorrect!"); }
+
+function ThirdQuestion(){ results("Correct!"); }
+function ThirdQuestionFalse(){ results("Incorrect!"); }
+
+function FourthQuestion(){ results("Correct!"); }
+function FourthQuestionFalse(){ results("Incorrect!"); }
+
+function FifthQuestion(){ results("Incorrect!"); }
+function FifthQuestionFalse(){ results("Correct!"); }
+
+function SixthQuestion(){ results("Correct!"); }
+function SixthQuestionFalse(){ results("Incorrect!"); }
+
+function SeventhQuestion(){ results("Incorrect!"); }
+function SeventhQuestionFalse(){ results("Correct! Treaty of Paris ended the war."); }
+
+function EighthQuestion(){ results("Correct!"); }
+function EighthQuestionFalse(){ results("Incorrect!"); }
+
+function NinthQuestion(){ results("Correct!"); }
+function NinthQuestionFalse(){ results("Incorrect!"); }
+
+function TenthQuestion(){ results("Incorrect!"); }
+function TenthQuestionFalse(){ results("Correct!"); }
+
+function EleventhQuestion(){ results("Incorrect!"); }
+function EleventhQuestionFalse(){ results("Correct!"); }
+
+function TwelfthQuestion(){ results("Correct!"); }
+function TwelfthQuestionFalse(){ results("Incorrect!"); }
+
+function ThirteenthQuestion(){ results("Correct!"); }
+function ThirteenthQuestionFalse(){ results("Incorrect!"); }
+
+function FourteenthQuestion(){ results("Incorrect!"); }
+function FourteenthQuestionFalse(){ results("Correct!"); }
+
+function FifteenthQuestion(){ results("Correct!"); }
+function FifteenthQuestionFalse(){ results("Incorrect!"); }
+
+function results(message) {
+   document.getElementById("results").textContent = message;
+}
+
+body
+{
+	background-color: #090063;
+	justify-content: center;
+	align-items: left;
+	
+	color: White;
+}
+button
+{
+	width: 75px;
+	height: 75px;
+	Background-color: Plain white;
+	margin: 10px;
+	border-radius: 7px;
+	text-align: center;
+	line-height: 75px;
+	font-weight: bold;
+}
+
+
+
+
+
