@@ -1,0 +1,63 @@
+<html>
+  <head>
+      <title>American History Quiz</title>
+      <link rel="stylesheet" href="KustomizingII.css">
+      <script src="AmericanHistoryQuizII.js"></script>
+  </head>
+<body>
+
+<img src="https://th-thumbnailer.cdn-si-edu.com/AgFPT7wsbg2IfblInF2zeb-sQ-Y=/fit-in/1600x0/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/32/82/32827c55-c567-4508-ae60-8fe37b647fc6/42-24017617-1.jpg"
+id="banner" width="620" height="300">
+<img src="https://www.battlefields.org/sites/default/files/styles/hero_large/public/thumbnails/image/Battle%20of%20Lake%20Erie%20Landscape.jpg.webp?h=f01a7442&itok=Fosrkd4h"
+id="banner" width="620" height="300">
+<img src="https://res.cloudinary.com/aenetworks/image/upload/c_fill,w_1200,h_630,g_auto/dpr_auto/f_auto/q_auto:eco/v1/the-british-burn-washington-d-c-200-years-agos-featured-photo"
+id="banner" width="620" height="300">
+
+<label>Congratulations for making to the second part of the quiz, you will answer 15 multiple choice questions about war of 1812</label>
+
+<div id="results"></div>
+    <label>
+    1. Which two countries fought in the War of 1812?
+ A. United States and France
+ B. United States and Spain
+ C. United States and Great Britain
+ D. Great Britain and France
+   </label>
+   <input type="text" id="txtEntAnswer" autofocus placeholder="">
+    
+    <label>
+   2. What was the main reason the United States declared war in 1812?
+ A. British support of Native American resistance
+ B. Impressment of American sailors
+ C. Trade restrictions by Britain
+ D. All of the above
+   </label>
+   <input type="text" id="txtEntAnswer" autofocus placeholder="">
+  
+    <label>
+  3. Who was the President of the United States during most of the War of 1812?
+ A. George Washington
+ B. Thomas Jefferson
+ C. James Madison
+ D. James Monroe
+  
+   </label>
+   <input type="text" id="txtEntAnswer" autofocus placeholder="">
+   
+    <label>
+   4.In what year did the War of 1812 begin?
+ A. 1810
+ B. 1811
+ C. 1812
+ D. 1815
+   </label>
+   <input type="text" id="txtEntAnswer" autofocus placeholder="">
+
+
+
+
+
+
+
+
+
